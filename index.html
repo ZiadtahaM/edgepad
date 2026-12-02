@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>edgepad</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>edgepad</h1>
+<p class="desc">Turn an Android phone into a trackpad, remote and control deck for a Windows, Ma</p>
+<div class="forknote">This is a fork of <a href="https://github.com/akshit-bansal11/edgepad">akshit-bansal11/edgepad</a>, kept for reference and contributions. It is not an original project.</div>
+<article><h1 align="center"><themed-picture data-catalyst-inline="true"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/edgepad/edgepad-wordmark-dark.svg"><img src="assets/brand/edgepad/edgepad-wordmark-light.svg" width="360" alt="Edgepad"></picture></themed-picture></h1>
+<p align="center">Turn an Android phone into a trackpad, a media remote and a control panel for a Windows, Mac or Linux laptop, over a direct Bluetooth link with nothing in between.</p>
+<p align="center">
+<a href="https://github.com/akshit-bansal11/edgepad/actions/workflows/ci.yml"><img src="https://github.com/akshit-bansal11/edgepad/actions/workflows/ci.yml/badge.svg" alt="CI" style="max-width: 100%;"></a>
+<a href="https://github.com/akshit-bansal11/edgepad/releases/latest"><img src="https://camo.githubusercontent.com/9c9f7f9a8004e361fc760309b591ea52436f98479835f3b0eab4f235cc2031a7/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f616b736869742d62616e73616c31312f65646765706164" alt="Latest release" data-canonical-src="https://img.shields.io/github/v/release/akshit-bansal11/edgepad" style="max-width: 100%;"></a>
+<a href="https://github.com/akshit-bansal11/edgepad/releases"><img src="https://camo.githubusercontent.com/1add2ad5b1d0824f661b372fb9be1fbb0a4076935f8f7a026c229ba887b97d44/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f646f776e6c6f6164732f616b736869742d62616e73616c31312f656467657061642f746f74616c" alt="Total downloads" data-canonical-src="https://img.shields.io/github/downloads/akshit-bansal11/edgepad/total" style="max-width: 100%;"></a>
+<a href="https://github.com/akshit-bansal11/edgepad/stargazers"><img src="https://camo.githubusercontent.com/217cb4db1728e284ec9cfc714154b251185f85c2206ecf58ce7c4283b7905391/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f73746172732f616b736869742d62616e73616c31312f656467657061643f7374796c653d666c6174" alt="Stars" data-canonical-src="https://img.shields.io/github/stars/akshit-bansal11/edgepad?style=flat" style="max-width: 100%;"></a>
+<a href="LICENSE"><img src="https://camo.githubusercontent.com/ea9f866c55f8810d031159ae1e6512a0cdecd552cf38a6b90df5fd2b0781af04/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6c6963656e73652f616b736869742d62616e73616c31312f65646765706164" alt="License" data-canonical-src="https://img.shields.io/github/license/akshit-bansal11/edgepad" style="max-width: 100%;"></a>
+<a href="https://github.com/akshit-bansal11/edgepad/commits/main"><img src="https://camo.githubusercontent.com/f665bf2f3c8ac37c3223e46e86f5a670a5bcab81f453e606064142ad81ddd12c/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6c6173742d636f6d6d69742f616b736869742d62616e73616c31312f65646765706164" alt="Last commit" data-canonical-src="https://img.shields.io/github/last-commit/akshit-bansal11/edgepad" style="max-width: 100%;"></a>
+<a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/07a57285c81cf16f8e23d1107eb675f07bd70bfdcf2d33b96fbc19151a38b144/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f706c6174666f726d732d416e64726f696425323025433225423725323057696e646f77732532302543322542372532306d61634f532532302543322542372532304c696e75782d696e666f726d6174696f6e616c"><img src="https://camo.githubusercontent.com/07a57285c81cf16f8e23d1107eb675f07bd70bfdcf2d33b96fbc19151a38b144/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f706c6174666f726d732d416e64726f696425323025433225423725323057696e646f77732532302543322542372532306d61634f532532302543322542372532304c696e75782d696e666f726d6174696f6e616c" alt="Platforms: Android, Windows, macOS, Linux" data-canonical-src="https://img.shields.io/badge/platforms-Android%20%C2%B7%20Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" style="max-width: 100%;"></a>
+<a href="https://getedgepad.com/docs" rel="nofollow"><img src="https://camo.githubusercontent.com/a53ec73f9a8875bac9fd1421aaebd4351a41d758392338b548b57abe38bdf166/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f646f63732d676574656467657061642e636f6d2d626c61636b" alt="Documentation" data-canonical-src="https://img.shields.io/badge/docs-getedgepad.com-black" style="max-width: 100%;"></a>
+</p>
+<p align="center"><a href="https://getedgepad.com/#demo" rel="nofollow"><img src="assets/demo-poster.jpg" width="880" alt="The Edgepad demo: a phone as a trackpad, dials and controls for a laptop. Watch it on the website." style="max-width: 100%;"></a></p>
+<h2>Contents</h2>
+<ul>
+<li><a href="#why-edgepad">Why Edgepad</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#what-people-say">What people say</a></li>
+<li><a href="#install">Install</a></li>
+<li><a href="#quick-start">Quick start</a></li>
+<li><a href="#how-it-works">How it works</a></li>
+<li><a href="#optional-extras">Optional extras</a></li>
+<li><a href="#languages">Languages</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#develop">Develop</a></li>
+<li><a href="#contributing">Contributing</a></li>
+<li><a href="#support">Support</a></li>
+<li><a href="#license">License</a></li>
+<li><a href="#credits">Credits</a></li>
+<li><a href="#star-history">Star history</a></li>
+</ul>
+<h2>Why Edgepad</h2>
+<p>It is for the times the laptop is across the room rather than under your hands: plugged into a television, docked on a desk you are not sitting at, parked somewhere a mouse dongle will not reach. The alternatives are a remote app that only sends media keys, or a remote-desktop app that streams the whole screen and wants an account and a network round trip to change the volume. Edgepad is neither. The phone and the laptop pair once, the way a headset does, and after that they talk directly: no account, no service in between, and over Bluetooth no Wi-Fi at all. The cost is Bluetooth's own: both ends need it, and it does not reach another room or the internet. Wi-Fi and USB connections are optional, off until you turn them on, and use a one-time code.</p>
+<div class="markdown-alert markdown-alert-warning"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-alert mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p><p><strong>Mac and Linux are still in testing. Please use them at your own risk.</strong> The Windows app is the one that has been run on a real laptop; the Mac app has been compiled and unit-tested in CI, and the Linux app has not been seen working on a Linux laptop yet. Expect rough edges, and report what you find.</p>
+</div>
+<h2>Features</h2>
+<p><strong>The control surface</strong></p>
+<ul>
+<li><strong>Corner rulers.</strong> Each corner holds a dial drawn as a ruler that wraps the bend: volume, brightness, media scrub, zoom, app switcher, refresh rate, scroll, desktops, browser tabs or the Devices dial. Split corners give each corner two dials.</li>
+<li><strong>Trackpad and gestures.</strong> One finger moves and clicks, two scroll and pinch, three and four fingers run actions you assign. Hold one finger still to drag; hold two still, then draw a shape to run an action or a macro.</li>
+<li><strong>Media.</strong> The track, the app playing it and where it is, with previous, play/pause and next.</li>
+<li><strong>Live state.</strong> The dials show the laptop's real volume, mute, brightness and playback position.</li>
+</ul>
+<p><strong>Controls</strong></p>
+<ul>
+<li><strong>Keyboard and Type text.</strong> A full on-screen keyboard, and a Type text box (from the keyboard, or straight from a button on the surface) that sends typed, dictated or pasted text to the laptop.</li>
+<li><strong>Gamepad.</strong> A virtual Xbox controller with analog sticks and triggers where a driver exists, key presses where it does not; layouts you build and keep per game.</li>
+<li><strong>Macros.</strong> Buttons that open a program, file, folder or web address on the laptop.</li>
+<li><strong>Annotate and sign.</strong> The phone as an absolute pen on the laptop's screen, or as a signature pad.</li>
+<li><strong>Capture.</strong> Region screenshot, whole screen and screen recording, optionally saved to the phone.</li>
+</ul>
+<p><strong>Sharing</strong></p>
+<ul>
+<li><strong>Shared clipboard.</strong> Text and images copied on the laptop arrive on the phone; the phone's copy is sent when you return to Edgepad.</li>
+<li><strong>Clipboard history.</strong> Controls &gt; Clipboard lists the last copies from the laptop and the phone; tap one to send it again. On Windows, Win+Alt+V opens the same history as a panel.</li>
+<li><strong>Share &gt; Edgepad.</strong> Send one text or image from any Android app, after a confirm screen that names the laptop.</li>
+<li><strong>Send files.</strong> Move one or many files, up to 2 GB each, either way: Controls &gt; Send a file on the phone, the tray or menu-bar row on the laptop. Checked by SHA-256, and an interrupted transfer resumes.</li>
+<li><strong>Update in place.</strong> The phone and the laptop apps update themselves from a signed release. See <a href="docs/UPDATES.md">docs/UPDATES.md</a>.</li>
+</ul>
+<p><strong>Presenting and moving</strong></p>
+<ul>
+<li><strong>Presenter and laser pointer.</strong> Next and Previous slide, the volume keys stepping slides, and a laser dot drawn on the laptop that leaves nothing behind.</li>
+<li><strong>Air mouse.</strong> Tilt the phone to move the pointer while a finger rests on the trackpad.</li>
+<li><strong>Floating dials.</strong> The dials over other apps, with Android's draw-over-apps permission.</li>
+<li><strong>App profiles.</strong> Dials and gestures switch with the app in front on the laptop. Off by default. Windows, Mac and Linux on X11.</li>
+</ul>
+<p><strong>On the phone</strong></p>
+<ul>
+<li><strong>Stats.</strong> Controls &gt; Stats shows System and Network pages for each laptop and for the phone.</li>
+<li><strong>Trackpad widgets.</strong> Clock, weather, system and network drawn behind the trackpad.</li>
+<li><strong>Power.</strong> Lock, sleep, hibernate, restart or shut down the laptop from the Controls popup. Restart and shut down wait 60 seconds, cancellable on the phone or the laptop. Each laptop shows only what it can do.</li>
+<li><strong>Quick Settings tile</strong> and play/pause and volume buttons in the stay-connected notification.</li>
+<li><strong>Laptop notifications.</strong> Off by default; Linux only for now.</li>
+</ul>
+<p><strong>For developers (optional, off until connected)</strong></p>
+<ul>
+<li><strong>AI screen and Git screen.</strong> Limits, spend and sessions for Claude Code, Codex, Gemini CLI and OpenCode, with approvals answered from the phone; and a read-only list of repositories, issues and pull requests from GitHub, GitLab, Gitea, Forgejo, Codeberg, Bitbucket and Gitee. See <a href="#optional-extras">Optional extras</a>.</li>
+</ul>
+<p><strong>And</strong></p>
+<ul>
+<li><strong>15 languages</strong> on the phone and the Windows app; the Mac and Linux apps follow the system language in 14 languages.</li>
+<li><strong>What Edgepad uses.</strong> One page listing every permission and every network destination, from the phone's first open and Settings &gt; About and updates.</li>
+<li><strong>Security levels.</strong> Trust the phone once, or add a six-digit PIN once per phone or on every connection.</li>
+<li><strong>Light or dark, upright or sideways,</strong> and a first-run guide.</li>
+</ul>
+<p>Details of each are in the <a href="docs/USER-GUIDE.md">user guide</a>.</p>
+<h2>What people say</h2>
+<blockquote>
+<p>For years I looked for a way to sync the clipboard between my phone and my laptop over Bluetooth, and never found one I was happy with — until Edgepad. It treats the Bluetooth link as a first-class part of the product, and the features built on top of it are inventive, genuinely useful, and put together in a way that feels coherent and looks good. It went far beyond what I expected.</p>
+<p>★★★★★ 5/5 — <a href="https://github.com/HaujetZhao">@HaujetZhao</a>, a daily user (<a href="https://github.com/akshit-bansal11/edgepad/issues/63" data-hovercard-type="issue" data-hovercard-url="/akshit-bansal11/edgepad/issues/63/hovercard">source</a>)</p>
+</blockquote>
+<h2>Install</h2>
+<p>Get both apps from the <a href="https://github.com/akshit-bansal11/edgepad/releases/latest">latest release</a>, under <strong>Assets</strong>. Each file is named for its release. <strong>Install the phone and the laptop app from the same release:</strong> the two refuse each other at the handshake when their protocol versions differ, and say so.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Where</th>
+<th>Needs</th>
+<th>Download</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phone</td>
+<td>Android 12 or later</td>
+<td><code class="notranslate">Edgepad-&lt;version&gt;.apk</code></td>
+<td>Allow installing from this source. Later releases install over it, and the app can fetch them itself.</td>
+</tr>
+<tr>
+<td>Windows laptop</td>
+<td>Windows 10 version 2004 or later, 64-bit</td>
+<td><code class="notranslate">Edgepad-&lt;version&gt;.exe</code></td>
+<td>One self-contained file. Not code-signed, so SmartScreen asks: <strong>More info</strong>, then <strong>Run anyway</strong>.</td>
+</tr>
+<tr>
+<td>Mac laptop</td>
+<td>macOS 13 or later</td>
+<td><code class="notranslate">Edgepad-&lt;version&gt;-mac.zip</code></td>
+<td>Apple Silicon and Intel. Ad hoc signed, not notarised: <strong>Open Anyway</strong> in System Settings. In testing.</td>
+</tr>
+<tr>
+<td>Linux laptop</td>
+<td>64-bit, BlueZ, systemd-logind</td>
+<td><code class="notranslate">Edgepad-&lt;version&gt;-linux-x64.tar.gz</code>, or <code class="notranslate">-linux-arm64.tar.gz</code> on an ARM laptop</td>
+<td>Run <code class="notranslate">install.sh</code> as root, then log out and back in once. In testing; the arm64 build has not been run on a device.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>Releases also carry <code class="notranslate">SHA256SUMS.txt</code>, and <code class="notranslate">gh attestation verify &lt;file&gt; --repo akshit-bansal11/edgepad</code> checks that a file was built by this repository's release workflow. Full steps for every platform, the optional ViGEmBus gamepad driver and the Linux requirements are in the <a href="docs/USER-GUIDE.md#install">user guide</a>.</p>
+<h2>Quick start</h2>
+<ol>
+<li>Install the phone app and one laptop app from the same release (above) and start the laptop app. It lives in the system tray, or on a Mac in the menu bar.</li>
+<li>Pair the phone with the laptop once in the laptop's Bluetooth settings, and confirm the code on both sides.</li>
+<li>Open Edgepad on the phone and tap the laptop.</li>
+<li>The first time, the laptop asks <strong>Trust this phone?</strong>. Choose <strong>Trust</strong> there.</li>
+<li>Use the corners and the trackpad. The phone remembers the laptop and reconnects when the app opens.</li>
+</ol>
+<p>More on connecting, Wi-Fi and USB, and what to do when the laptop ignores the phone is in the <a href="docs/USER-GUIDE.md">user guide</a>.</p>
+<h2>How it works</h2>
+<p>The phone recognises gestures and sends small semantic frames (move the pointer, press a button, run action 3, set control 0 to 55). The laptop owns the table of what each action does and carries it out with the platform's own APIs, then reports its state back so the dials show real values. The default link is Bluetooth Classic RFCOMM between two already-paired devices; the optional Wi-Fi or USB link is encrypted and starts with a one-time pairing code.</p>
+<div class="highlight highlight-source-mermaid"><pre class="notranslate"><span class="pl-k">flowchart</span> <span class="pl-c1">LR</span>
+  <span class="pl-k">subgraph</span> <span class="pl-en">Phone</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>"Android phone app"<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Surface</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>Control surface: gestures, dials, keyboard, gamepad<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Link</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>LaptopLink: reader and writer threads<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Surface</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Link</span>
+  <span class="pl-k">end</span>
+
+  <span class="pl-ent">Link</span> <span class="pl-k">&lt;--&gt;</span><span class="pl-k">|</span><span class="pl-s">"Bluetooth RFCOMM, default"</span><span class="pl-k">|</span> <span class="pl-ent">Server</span>
+  <span class="pl-ent">Link</span> <span class="pl-k">&lt;-.-&gt;</span><span class="pl-k">|</span><span class="pl-s">"Wi-Fi or USB, encrypted, after a one-time pairing code"</span><span class="pl-k">|</span> <span class="pl-ent">Server</span>
+
+  <span class="pl-k">subgraph</span> <span class="pl-en">Laptop</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>"Laptop app"<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Server</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>Session: frame codec and dispatcher<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Server</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Parts</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>Input injection, media, volume and brightness, clipboard, macros, capture<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Core</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>Shared core, C#: protocol, handshake, trust and PIN, dispatcher, macros, strokes<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span>
+  <span class="pl-k">end</span>
+
+  <span class="pl-ent">Win</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>Windows app: WinForms tray, SendInput, Core Audio, ViGEmBus<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Core</span>
+  <span class="pl-ent">Lin</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>Linux app: Avalonia tray, BlueZ, uinput<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Core</span>
+  <span class="pl-ent">Mac</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span><span class="pl-s"><span class="pl-pds">"</span>Mac app in Swift: AppKit menu bar, IOBluetooth, CGEvent, its own copy of the core<span class="pl-pds">"</span></span><span class="pl-pds"><span class="pl-sg">]</span></span></span>
+  <span class="pl-ent">Server</span> <span class="pl-k">-.-</span> <span class="pl-ent">Win</span>
+  <span class="pl-ent">Server</span> <span class="pl-k">-.-</span> <span class="pl-ent">Lin</span>
+  <span class="pl-ent">Server</span> <span class="pl-k">-.-</span> <span class="pl-ent">Mac</span></pre></div>
+<p>A first pairing and connection over Bluetooth. Trust comes before the PIN, and the PIN gate runs only when the laptop's security level asks for it.</p>
+<div class="highlight highlight-source-mermaid"><pre class="notranslate"><span class="pl-k">sequenceDiagram</span>
+  <span class="pl-k">actor</span> <span class="pl-ent">Owner</span>
+  <span class="pl-k">participant</span> <span class="pl-ent">Phone</span> <span class="pl-k">as</span> <span class="pl-ent">Phone app</span>
+  <span class="pl-k">participant</span> <span class="pl-ent">Laptop</span> <span class="pl-k">as</span> <span class="pl-ent">Laptop app</span>
+
+  <span class="pl-ent">Owner</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Phone</span><span class="pl-k">:</span> <span class="pl-s">Pair once in the laptop's Bluetooth settings</span>
+  <span class="pl-ent">Phone</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Laptop</span><span class="pl-k">:</span> <span class="pl-s">Connect over RFCOMM, paired devices only</span>
+  <span class="pl-ent">Phone</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Laptop</span><span class="pl-k">:</span> <span class="pl-s">HELLO with magic EDGP and protocol version</span>
+  <span class="pl-ent">Laptop</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Laptop</span><span class="pl-k">:</span> <span class="pl-s">Version check and lock-out check</span>
+  <span class="pl-k">alt</span> <span class="pl-s">version differs</span>
+    <span class="pl-ent">Laptop</span><span class="pl-k">--&gt;&gt;</span><span class="pl-ent">Phone</span><span class="pl-k">:</span> <span class="pl-s">HELLO_ACK with the laptop's version, then close</span>
+  <span class="pl-k">else</span> <span class="pl-s">same version</span>
+    <span class="pl-ent">Laptop</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Owner</span><span class="pl-k">:</span> <span class="pl-s">Trust this phone?</span>
+    <span class="pl-ent">Owner</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Laptop</span><span class="pl-k">:</span> <span class="pl-s">Trust</span>
+    <span class="pl-k">opt</span> <span class="pl-s">security level 2 first time, or level 3 every connection</span>
+      <span class="pl-ent">Laptop</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Phone</span><span class="pl-k">:</span> <span class="pl-s">PIN_REQUEST with attempts left</span>
+      <span class="pl-ent">Phone</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Laptop</span><span class="pl-k">:</span> <span class="pl-s">PIN_ANSWER with six digits</span>
+    <span class="pl-k">end</span>
+    <span class="pl-ent">Laptop</span><span class="pl-k">--&gt;&gt;</span><span class="pl-ent">Phone</span><span class="pl-k">:</span> <span class="pl-s">HELLO_ACK</span>
+    <span class="pl-ent">Laptop</span><span class="pl-k">--&gt;&gt;</span><span class="pl-ent">Phone</span><span class="pl-k">:</span> <span class="pl-s">STATE snapshot: volume, microphone, brightness, media</span>
+  <span class="pl-k">end</span>
+  <span class="pl-ent">Phone</span><span class="pl-k">-&gt;&gt;</span><span class="pl-ent">Laptop</span><span class="pl-k">:</span> <span class="pl-s">MOVE, SCROLL, ACTION, KEY and other frames</span>
+  <span class="pl-ent">Laptop</span><span class="pl-k">--&gt;&gt;</span><span class="pl-ent">Phone</span><span class="pl-k">:</span> <span class="pl-s">STATE changes as they happen</span></pre></div>
+<p>Read more: <a href="docs/ARCHITECTURE.md">docs/ARCHITECTURE.md</a> for the apps, their threads and the trust model, <a href="docs/PROTOCOL.md">docs/PROTOCOL.md</a> for the wire format, and the <a href="https://getedgepad.com/docs" rel="nofollow">online documentation</a>.</p>
+<h2>Optional extras</h2>
+<p>Edgepad does everything above without these. They are here if you want them, and each one is off until you turn it on. In the laptop app, open the menu and choose <strong>Integrations…</strong>. Nothing is assumed to be installed.</p>
+<ul>
+<li><strong>Trackpad widgets.</strong> Clock, weather, system numbers and network (and AI usage, once Claude Code or Codex is connected), drawn behind the trackpad. Move them in the layout editor.</li>
+<li><strong>Stats.</strong> The laptop's processor, memory, disks and network, from Controls &gt; Stats on the phone. Turn on System stats in the Integrations window.</li>
+</ul>
+<p>For developers, there are also an AI screen and a Git screen. They never appear in the phone's Controls until you connect them on the laptop, and you can hide any Controls tile with <strong>Edit</strong>.</p>
+<ul>
+<li><strong>AI tools.</strong> Claude Code, Codex, Gemini CLI and OpenCode. Approve their requests from the phone and see their sessions. Usage limits are shown for Claude Code and Codex only. Needs Claude Code, Codex 0.159 or newer, Gemini CLI or OpenCode. Nothing else to install: the hooks run the Edgepad app itself, and the app reads Claude spend from Claude Code's own transcripts.</li>
+<li><strong>Git hosts.</strong> A read-only list of repositories, issues and pull requests from GitHub, GitLab, Gitea, Forgejo, Codeberg, Bitbucket and Gitee. Edgepad calls no write endpoint of any host. GitHub signs in through a read-only GitHub App, "Edgepad Dashboard", which can read but never change anything and sees only the repositories you install it on. Private repositories show up once you choose them: click <strong>Choose repos on GitHub</strong> in the laptop window, or tap "Private repos missing?" on the phone. If you signed in before 5.0.0, sign in again.</li>
+</ul>
+<p>What leaves the laptop:</p>
+<ul>
+<li>The city name, sent to open-meteo.com for the weather widget. Weather data by Open-Meteo.com.</li>
+<li>Calls to the Git host you connect, made with your own sign-in or token, while it is connected.</li>
+<li>The speed test, only when you tap it on the phone's Network page.</li>
+<li>Nothing else. There is no server and no telemetry. Every destination is listed in <a href="docs/DATA-AND-PERMISSIONS.md">docs/DATA-AND-PERMISSIONS.md</a>.</li>
+</ul>
+<p>What the laptop reads locally:</p>
+<ul>
+<li>Claude Code transcripts, to count tokens.</li>
+<li>Codex <code class="notranslate">sessions</code> files, for its state, tokens and limits. Codex's <code class="notranslate">auth.json</code> is never opened.</li>
+</ul>
+<p>Dollar amounts are estimates at API list prices, and the screens say so. A model with no published price shows "at least".</p>
+<p>Codex must trust the Edgepad plugin before its approvals work. This is a step inside Codex, not in Edgepad. In the Codex CLI, type <code class="notranslate">/hooks</code> and trust Edgepad. In the Codex desktop app, go to Settings &gt; Hooks &gt; Review hooks. The Integrations window waits until the first event arrives.</p>
+<p>Open the Integrations window from the tray icon &gt; <strong>Integrations…</strong> on Windows and Linux, or the menu-bar icon &gt; <strong>Integrations…</strong> on macOS. The AI and Git tiles appear in the phone's Controls only after you connect something here.</p>
+<p>Connect Claude Code:</p>
+<ol>
+<li>Install Claude Code on this computer if you have not: <a href="https://claude.com/claude-code" rel="nofollow">https://claude.com/claude-code</a></li>
+<li>Click <strong>Connect</strong>. Edgepad adds its plugin to Claude Code.</li>
+<li>Restart open Claude Code sessions, or type <code class="notranslate">/reload-plugins</code> in them.</li>
+<li>On your phone, turn on Settings › Developer › Developer mode, then open Controls › Developer › AI.</li>
+</ol>
+<p>Connect Codex:</p>
+<ol>
+<li>Install Codex on this computer if you have not: <a href="https://developers.openai.com/codex" rel="nofollow">https://developers.openai.com/codex</a></li>
+<li>Click <strong>Connect</strong>. Edgepad adds its plugin to Codex.</li>
+<li>In Codex, type <code class="notranslate">/hooks</code> and trust Edgepad. In the Codex app: Settings &gt; Hooks &gt; Review hooks.</li>
+<li>On your phone, turn on Settings › Developer › Developer mode, then open Controls › Developer › AI. It appears once Codex sends its first event.</li>
+</ol>
+<p>After an Edgepad update that changes the plugin's hooks, Codex skips them until you trust them again. Edgepad shows a notification when that happens: type <code class="notranslate">/hooks</code> in Codex and trust Edgepad again.</p>
+<p>Connect Gemini CLI:</p>
+<ol>
+<li>Install Gemini CLI on this computer if you have not.</li>
+<li>Click <strong>Connect</strong>. Edgepad adds its hooks to your Gemini CLI settings.</li>
+<li>Restart open Gemini CLI sessions.</li>
+</ol>
+<p>Connect OpenCode:</p>
+<ol>
+<li>Install OpenCode on this computer if you have not.</li>
+<li>Click <strong>Connect</strong>. Edgepad adds its plugin to the OpenCode plugins folder.</li>
+<li>Restart open OpenCode sessions.</li>
+</ol>
+<p>Connect GitHub:</p>
+<ol>
+<li>Click <strong>Sign in with GitHub</strong>. A github.com page opens.</li>
+<li>Enter the code shown in the Integrations window and click <strong>Authorize</strong>.</li>
+<li>On your phone, turn on Settings › Developer › Developer mode, then open Controls › Developer › Git.</li>
+</ol>
+<p>Connect GitLab: click <strong>Sign in</strong> and enter the code on the page that opens. For a self-hosted server, click <strong>Add a self-hosted server…</strong>, and paste a personal access token with only the <code class="notranslate">read_api</code> scope. On gitlab.com, <strong>Use a token instead</strong> takes the same kind of token, and unlike the sign-in it does not run out after 2 hours.</p>
+<p>Connect Gitea, Forgejo or Codeberg: on your server, open Settings &gt; Applications and create an access token with read access. Click <strong>Add</strong>, check the server address (Codeberg is the default) and paste the token.</p>
+<p>Connect Bitbucket: in your Atlassian account, create an API token with read access to Bitbucket. Click <strong>Add</strong>, enter your Bitbucket email and paste the token.</p>
+<p>Connect Gitee: on gitee.com, open Settings &gt; Personal access tokens and create a token with read access. Click <strong>Add</strong> and paste the token.</p>
+<p>Before you uninstall Edgepad, press <strong>Disconnect</strong> for each AI tool in the Integrations window. Otherwise a leftover entry stays in each tool. To revoke GitHub access, open <a href="https://github.com/settings/apps/authorizations">https://github.com/settings/apps/authorizations</a>, find Edgepad Dashboard, and choose <strong>Revoke</strong>.</p>
+<h2>Languages</h2>
+<p>Edgepad speaks English plus Simplified Chinese, Spanish, Hindi, German, French, Portuguese (Brazil), Japanese, Arabic, Russian, Korean, Italian, Dutch, Turkish and Polish: 15 in all, on the phone app and the Windows app. The Mac and Linux apps follow the system language in 14 languages. The phone follows the system language, and on Android 13 and later Edgepad can have its own language in Android's per-app language settings. Windows follows its display language. Translators: see <a href="docs/i18n/README.md">docs/i18n/README.md</a>.</p>
+<h2>Security</h2>
+<p>Only a phone that is paired with the laptop can connect, and only a phone you answer <strong>Trust</strong> for is admitted. Every trusted phone has full keyboard-level control of the laptop, so trust only your own. An optional PIN, set on the laptop only, adds a lock-out against guessing. There is no server, no account and no telemetry. Every permission, data flow and internet host is listed in <a href="docs/DATA-AND-PERMISSIONS.md">docs/DATA-AND-PERMISSIONS.md</a>. The boundaries and the known limits are in <a href="SECURITY.md">SECURITY.md</a> (report a hole privately, as it describes); the levels and the PIN are explained in the <a href="docs/USER-GUIDE.md#security-levels-and-the-pin">user guide</a>.</p>
+<h2>Develop</h2>
+<p>You need JDK 17 and the Android SDK for the phone, the .NET SDK pinned in <code class="notranslate">global.json</code> for Windows and Linux, a Mac with Xcode for the Mac app, Node 24 or later for the site, and PowerShell 7 for the gate. Install only what the part you are changing needs. One command checks everything it can run:</p>
+<div class="highlight highlight-source-powershell"><pre class="notranslate">pwsh scripts<span class="pl-k">/</span>check.ps1                  <span class="pl-c"><span class="pl-c">#</span> formats in place, then checks everything</span>
+pwsh scripts<span class="pl-k">/</span>check.ps1 <span class="pl-k">-</span>Ci              <span class="pl-c"><span class="pl-c">#</span> what CI runs: fails on unformatted code instead of fixing it</span></pre></div>
+<p>The repository layout, per-app gates, how to run it locally and what the tests cover are in <a href="docs/DEVELOPING.md">docs/DEVELOPING.md</a>; how to send a change back is in <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+<h2>Contributing</h2>
+<ul>
+<li><strong>A bug, or something Edgepad should do:</strong> <a href="https://github.com/akshit-bansal11/edgepad/issues/new/choose">open an issue</a>. The bug report and feature request templates ask for what is needed to act on it. Open one before starting anything bigger than a fix, so the design can be talked through before code exists.</li>
+<li><strong>A security hole:</strong> report it privately, as <a href="SECURITY.md">SECURITY.md</a> describes, not in a public issue.</li>
+<li><strong>Someone behaving badly:</strong> everyone here is held to the <a href="CODE_OF_CONDUCT.md">code of conduct</a>, and it says how to report a breach privately.</li>
+<li><strong>A change:</strong> make it on a branch of your fork, run the gate until it is clean, push the branch to your fork and open a pull request against <code class="notranslate">main</code> here. CI runs the gate on every app for every pull request, and the site's gate when the site or the protocol fixtures change. <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> has the details: keeping the apps in step, tests, commit messages and style.</li>
+</ul>
+<p>Releases are built and published by the maintainer; <a href="CHANGELOG.md">CHANGELOG.md</a> lists what each one changed.</p>
+<h2>Support</h2>
+<p>Edgepad is free and stays free. If it is useful to you and you would like to say so with money, there are three ways:</p>
+<ul>
+<li><strong><a href="https://ko-fi.com/akshit_bansal11" rel="nofollow">Ko-fi</a></strong>, from anywhere.</li>
+<li><strong><a href="https://paypal.me/AkshitBansal141" rel="nofollow">PayPal</a></strong>, from anywhere.</li>
+<li><strong>UPI</strong>, from any UPI app in India: <code class="notranslate">artistbansal2004@okaxis</code></li>
+</ul>
+<p>A star, a bug report or telling someone about it helps as much.</p>
+<h2>Featured on</h2>
+<p><a href="https://auraplusplus.com/projects/edgepad" rel="nofollow">Aura++</a> · <a href="https://www.scrolllaunch.com/products/edgepad?ref=badge" rel="nofollow">ScrollLaunch</a></p>
+<h2>License</h2>
+<p><a href="LICENSE">MIT</a>.</p>
+<h2>Credits</h2>
+<ul>
+<li>Thanks to <a href="https://github.com/HaujetZhao">@HaujetZhao</a> for asking for the translations (<a href="https://github.com/akshit-bansal11/edgepad/issues/63" data-hovercard-type="issue" data-hovercard-url="/akshit-bansal11/edgepad/issues/63/hovercard">#63</a>) and for Type text on the control surface (<a href="https://github.com/akshit-bansal11/edgepad/issues/65" data-hovercard-type="issue" data-hovercard-url="/akshit-bansal11/edgepad/issues/65/hovercard">#65</a>), both laid out so clearly they were straightforward to build, and for the review above.</li>
+<li>The phone app's icons are Edgepad's own, drawn for it (24 px grid, 1.5 stroke, round caps). The desktop apps' icons are <a href="https://lucide.dev" rel="nofollow">Lucide</a>, ISC licence; the few that came from Feather are MIT. The desktop apps draw Lucide's own paths, and the licence text ships inside the exe beside the icons. The APK also carries it as <code class="notranslate">assets/licenses/Lucide-LICENSE.txt</code>, because the app logo's music note is still Lucide's.</li>
+<li>The typeface is <a href="https://www.latofonts.com" rel="nofollow">Lato</a>, by Łukasz Dziedzic, SIL Open Font License 1.1. Both apps bundle it, and its licence ships inside the APK as <code class="notranslate">assets/licenses/Lato-OFL.txt</code> and inside the exe beside the fonts. The website also sets code in <a href="https://github.com/JetBrains/JetBrainsMono">JetBrains Mono</a>, under the same licence.</li>
+<li>The media players' logos (Spotify, Netflix, YouTube and the rest, in <code class="notranslate">android/app/src/main/res/raw</code>) are trademarks of their owners. The phone shows one only to say which app is playing on the laptop; that implies no endorsement by, or affiliation with, any of them. The SVG files were supplied by the maintainer and are drawn as supplied.</li>
+<li>The Windows app uses <a href="https://github.com/naudio/NAudio">NAudio</a> (MIT), <code class="notranslate">System.Management</code> and <a href="https://github.com/nefarius/ViGEm.NET">Nefarius.ViGEm.Client</a> (MIT); the Linux app uses <a href="https://avaloniaui.net" rel="nofollow">Avalonia</a>, Avalonia.Desktop and Avalonia.Themes.Fluent (12.1.4, MIT) and Tmds.DBus.Protocol (0.94.1, MIT), each licence read from the package's nuspec; Avalonia also brings SkiaSharp (3.119.4) and HarfBuzzSharp (8.3.1.3) with their <code class="notranslate">NativeAssets.Linux</code> packages (MIT), whose native libraries are bundled into the Linux app and compile in Skia, HarfBuzz, FreeType, libpng, zlib and other code under its own licences, listed in those packages' <code class="notranslate">THIRD-PARTY-NOTICES.txt</code>; the phone app uses <a href="https://github.com/BigBadaboom/androidsvg">AndroidSVG</a> (Apache 2.0). The notices of every package each desktop app bundles, and of the .NET runtime, are written by <code class="notranslate">scripts/notices.sh</code> at build time: embedded in the exe as <code class="notranslate">THIRD-PARTY-NOTICES.txt</code>, and in the Linux archive under <code class="notranslate">licenses/</code>. <a href="https://github.com/nefarius/ViGEmBus">ViGEmBus</a> (BSD 3-Clause) is a separate install and is not distributed with Edgepad.</li>
+</ul>
+<h2>Star history</h2>
+<p><a href="https://star-history.com/#akshit-bansal11/edgepad&amp;Date" rel="nofollow"><img src="https://camo.githubusercontent.com/cb217e389a662afc069e7c8bd72db16bcf8226fd8c5d9836b114b54ae5527a53/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f7376673f7265706f733d616b736869742d62616e73616c31312f6564676570616426747970653d44617465" alt="Star History Chart" data-canonical-src="https://api.star-history.com/svg?repos=akshit-bansal11/edgepad&amp;type=Date" style="max-width: 100%;"></a></p></article>
+<footer><a href="https://github.com/ZiadtahaM/edgepad">View on GitHub</a></footer>
+</main></body></html>
